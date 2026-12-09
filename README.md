@@ -32,5 +32,5 @@ I architect secure, production-grade web platforms from relational schema design
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mayaelli&bg_color=141113&color=B8AEB2&line=C98A95&point=FBF9F9&area=true&area_color=C98A95&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" width="100%" />
+  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D Contribution Skyline" width="100%" />
 </p>
