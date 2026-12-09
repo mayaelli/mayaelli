@@ -1,5 +1,5 @@
 # About Me:
-*  Full-Stack Developer & Summa Cum Laude IT Graduate specializing in Next.js, TypeScript, Node.js, and database systems.
+*  Full-Stack Developer & IT Graduate specializing in Next.js, TypeScript, Node.js, and database systems.
 *  Passionate about architecting secure production-grade web platforms, database security (Row-Level Security), and data-driven applications.
 *  Actively expanding my technical expertise into **Cybersecurity & Web Application Security** (TryHackMe & Cisco certified).
 *  Open to collaboration, knowledge-sharing, and connecting with professionals in tech, software engineering, and security.
