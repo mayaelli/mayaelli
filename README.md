@@ -1,4 +1,4 @@
-### Marhamah S. Ali · Amára.
+### Amára.
 **Full-Stack Developer & Database Systems Engineer** — Iligan City, Philippines
 
 I architect secure, production-grade web platforms from relational schema design and Row-Level Security to deterministic backend logic and responsive interfaces. BS Information Technology (*Summa Cum Laude*, MSU-IIT), currently expanding into **Web Application & Database Security** (TryHackMe & Cisco certified).
