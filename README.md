@@ -28,5 +28,9 @@ I architect secure, production-grade web platforms from relational schema design
 ---
 
 <p align="left">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=mayaelli&layout=compact&theme=rose&title_color=C98A95&text_color=B8AEB2&bg_color=141113&border_color=282124" alt="Top Languages" height="150" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=mayaelli&layout=compact&theme=rose&title_color=C98A95&text_color=B8AEB2&bg_color=141113&border_color=282124" alt="Top Languages" height="145" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mayaelli&bg_color=141113&color=B8AEB2&line=C98A95&point=FBF9F9&area=true&area_color=C98A95&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" width="100%" />
 </p>
